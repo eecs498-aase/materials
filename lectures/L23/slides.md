@@ -195,3 +195,19 @@ Direction: The rest of the time is questions.
 
 Questions.
 -->
+
+---
+layout: none
+class: story
+---
+
+# Go To Ann Arbor
+
+<img class="story-still" src="./assets/slides/l23-annarbor-0.png" />
+
+
+<!--
+Direction: The last slide. Leave it up as people leave.
+
+One last thing before you go. Go To Ann Arbor lets you explore Ann Arbor in 3D, on foot, by car, by bike or by helicopter. It was made by mrubens on Lamp, an app that builds things like this from a description using ChatGPT or Claude. Try it at lamp.dev/mrubens/go-to-ann-arbor.
+-->
