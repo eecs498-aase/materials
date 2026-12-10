@@ -23,7 +23,7 @@ class: story
 <!--
 Direction: Under a minute. No clicks.
 
-This is Hackathon 3. Due Thursday, December 10, at 4:30 PM, so you have until 4:30 today, in this room.
+This is Hackathon 3. Open a draft PR by the end of class today. The final version is due Thursday, December 17, at 11:59 PM.
 -->
 
 ---
@@ -293,13 +293,13 @@ class: story
 <!--
 Direction: Under a minute. Three clicks.
 
-There are two dates. Due Thursday, December 10, at 4:30 PM, today: a draft PR. Due Thursday, December 17, at 11:59 PM: your sessions zip on Canvas.
+There are two dates. Due today, Thursday, December 10, at 4:30 PM, the end of class: a draft PR. Due Thursday, December 17, at 11:59 PM: your final PR and your sessions.
 
-Click. Your design and your feature, committed and pushed to your fork.
+Click. A draft PR, a draft pull request, from your fork to eecs498-aase/go-to-ann-arbor, with your design and whatever you have built by the end of class. Our repo is itself a fork, so check that the base repository is eecs498-aase/go-to-ann-arbor and not the original author's.
 
-Click. Then open a draft PR, a draft pull request, from your fork to eecs498-aase/go-to-ann-arbor before 4:30. Our repo is itself a fork, so when you open it, check that the base repository is eecs498-aase/go-to-ann-arbor and not the original author's.
+Click. Keep pushing to it this week. When your feature is done, mark it ready for review, by Dec 17 at 11:59 PM.
 
-Click. The draft is not the end. Keep pushing to it after today, and mark it ready for review when your feature is done. If you keep working, run the script again and upload the new zip by December 17.
+Click. Also by Dec 17 at 11:59 PM, run collect-sessions.py and put the sessions zip on Canvas.
 -->
 
 ---
