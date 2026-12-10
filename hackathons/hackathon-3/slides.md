@@ -240,7 +240,7 @@ Click. Codex saves each session under .codex/sessions in your home folder, then 
 
 Click. Claude Code saves them under .claude/projects, in a folder named after your repo's path with dashes in place of the slashes. One file per session.
 
-Click. Hand in all of today's sessions for this repo, zipped, on the Hackathon 3 assignment on Canvas.
+Click. Hand in all of today's sessions for this repo, zipped, on the Hackathon 3: Session Files assignment on Canvas.
 
 Click. You don't have to dig for them. collect-sessions.py finds and zips them for you, on the next slide.
 -->
@@ -270,7 +270,7 @@ Click. Start Codex or Claude from inside your repo. cd into it first. The script
 
 Click. When you are done, run python3 collect-sessions.py from the repo. It finds every Codex and Claude Code session that ran there and zips them.
 
-Click. Upload hackathon-3-sessions.zip to the Hackathon 3 assignment on Canvas.
+Click. Upload hackathon-3-sessions.zip to the Hackathon 3: Session Files assignment on Canvas.
 
 Click. Never commit the zip. Your fork is public, and your sessions hold every prompt you typed. Git already ignores the file, so leave it that way.
 -->
