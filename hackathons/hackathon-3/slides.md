@@ -220,6 +220,36 @@ layout: none
 class: story
 ---
 
+# Where your sessions are
+
+<v-switch>
+  <template #0><img class="story-still" src="./assets/slides/h3-where-0.png" /></template>
+  <template #1><img class="story-still" src="./assets/slides/h3-where-1.png" /></template>
+  <template #2><img class="story-still" src="./assets/slides/h3-where-2.png" /></template>
+  <template #3><img class="story-still" src="./assets/slides/h3-where-3.png" /></template>
+  <template #4><img class="story-still" src="./assets/slides/h3-where-4.png" /></template>
+</v-switch>
+
+
+<!--
+Direction: About a minute. Four clicks.
+
+We grade how you worked as well as what you built, so you hand in your agent sessions. Each tool saves them as files in your home folder.
+
+Click. Codex saves each session under .codex/sessions in your home folder, then a folder for the year, the month and the day. Today's are in 2026/12/10, one rollout file per session.
+
+Click. Claude Code saves them under .claude/projects, in a folder named after your repo's path with dashes in place of the slashes. One file per session.
+
+Click. Hand in all of today's sessions for this repo, zipped, on the Hackathon 3 assignment on Canvas.
+
+Click. You don't have to dig for them. collect-sessions.py finds and zips them for you, on the next slide.
+-->
+
+---
+layout: none
+class: story
+---
+
 # Handing in your sessions
 
 <v-switch>
@@ -234,7 +264,7 @@ class: story
 <!--
 Direction: About a minute. Four clicks.
 
-We grade how you worked as well as what you built, so you hand in your agent sessions.
+Here is how to hand them in.
 
 Click. Start Codex or Claude from inside your repo. cd into it first. The script finds sessions by the folder they ran in.
 
