@@ -8,6 +8,8 @@ Engineering, University of Michigan, Fall 2026.
 - `lectures/` holds one folder per lecture (`L01`, `L02`, ...), each
   with a `slides.md`, a `slides.pdf`, and a `slides.pptx`.
 - `labs/` holds one folder per lab (`Lab00`, `Lab01`, ...), same shape.
+- `hackathons/` holds the deck for each hackathon that has one
+  (`hackathon-3`), same shape.
 - `demos/` holds the codebases the live demos run on, one folder per demo,
   named for the lecture it belongs to (`L01-notes-cli`,
   `L03-transcript-analytics`). Each has a README and a `reset` script: run
