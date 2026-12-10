@@ -236,11 +236,11 @@ Direction: About a minute. Four clicks.
 
 We grade how you worked as well as what you built, so you hand in your agent sessions. Each tool saves them as files in your home folder.
 
-Click. Codex saves each session under .codex/sessions in your home folder, then a folder for the year, the month and the day. Today's are in 2026/12/10, one rollout file per session.
+Click. Codex saves each session under .codex/sessions in your home folder, then a folder for the year, the month and the day. Today's are in 2026/12/10, and each later day gets its own folder, one rollout file per session.
 
 Click. Claude Code saves them under .claude/projects, in a folder named after your repo's path with dashes in place of the slashes. One file per session.
 
-Click. Hand in all of today's sessions for this repo, zipped, on the Hackathon 3: Session Files assignment on Canvas.
+Click. Hand in all of them for this repo, today's and any later ones, zipped, on the Hackathon 3: Session Files assignment on Canvas.
 
 Click. You don't have to dig for them. collect-sessions.py finds and zips them for you, on the next slide.
 -->
@@ -287,22 +287,19 @@ class: story
   <template #1><img class="story-still" src="./assets/slides/h3-turnin-1.png" /></template>
   <template #2><img class="story-still" src="./assets/slides/h3-turnin-2.png" /></template>
   <template #3><img class="story-still" src="./assets/slides/h3-turnin-3.png" /></template>
-  <template #4><img class="story-still" src="./assets/slides/h3-turnin-4.png" /></template>
 </v-switch>
 
 
 <!--
-Direction: Under a minute. Four clicks.
+Direction: Under a minute. Three clicks.
 
-Due Thursday, December 10, at 4:30 PM: a draft PR and your sessions. That is how you turn in Hackathon 3.
+There are two dates. Due Thursday, December 10, at 4:30 PM, today: a draft PR. Due Thursday, December 17, at 11:59 PM: your sessions zip on Canvas.
 
 Click. Your design and your feature, committed and pushed to your fork.
 
 Click. Then open a draft PR, a draft pull request, from your fork to eecs498-aase/go-to-ann-arbor before 4:30. Our repo is itself a fork, so when you open it, check that the base repository is eecs498-aase/go-to-ann-arbor and not the original author's.
 
-Click. The hackathon-3-sessions.zip from the last slide, on Canvas, by 4:30 as well.
-
-Click. The draft is not the end. Keep pushing to it after today, and mark it ready for review when your feature is done. If you keep working, run the script again and upload the new zip.
+Click. The draft is not the end. Keep pushing to it after today, and mark it ready for review when your feature is done. If you keep working, run the script again and upload the new zip by December 17.
 -->
 
 ---
