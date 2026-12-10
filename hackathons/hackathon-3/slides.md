@@ -220,6 +220,36 @@ layout: none
 class: story
 ---
 
+# Handing in your sessions
+
+<v-switch>
+  <template #0><img class="story-still" src="./assets/slides/h3-sessions-0.png" /></template>
+  <template #1><img class="story-still" src="./assets/slides/h3-sessions-1.png" /></template>
+  <template #2><img class="story-still" src="./assets/slides/h3-sessions-2.png" /></template>
+  <template #3><img class="story-still" src="./assets/slides/h3-sessions-3.png" /></template>
+  <template #4><img class="story-still" src="./assets/slides/h3-sessions-4.png" /></template>
+</v-switch>
+
+
+<!--
+Direction: About a minute. Four clicks.
+
+We grade how you worked as well as what you built, so you hand in your agent sessions.
+
+Click. Start Codex or Claude from inside your repo. cd into it first. The script finds sessions by the folder they ran in.
+
+Click. When you are done, run python3 collect-sessions.py from the repo. It finds every Codex and Claude Code session that ran there and zips them.
+
+Click. Upload hackathon-3-sessions.zip to the Hackathon 3 assignment on Canvas.
+
+Click. Never commit the zip. Your fork is public, and your sessions hold every prompt you typed. Git already ignores the file, so leave it that way.
+-->
+
+---
+layout: none
+class: story
+---
+
 # What you turn in
 
 <v-switch>
@@ -227,19 +257,22 @@ class: story
   <template #1><img class="story-still" src="./assets/slides/h3-turnin-1.png" /></template>
   <template #2><img class="story-still" src="./assets/slides/h3-turnin-2.png" /></template>
   <template #3><img class="story-still" src="./assets/slides/h3-turnin-3.png" /></template>
+  <template #4><img class="story-still" src="./assets/slides/h3-turnin-4.png" /></template>
 </v-switch>
 
 
 <!--
-Direction: Under a minute. Three clicks.
+Direction: Under a minute. Four clicks.
 
-Due Thursday, December 10, at 4:30 PM: a draft pull request. That is how you turn in Hackathon 3.
+Due Thursday, December 10, at 4:30 PM: a draft PR and your sessions. That is how you turn in Hackathon 3.
 
 Click. Your design and your feature, committed and pushed to your fork.
 
 Click. Then open a draft PR, a draft pull request, from your fork to eecs498-aase/go-to-ann-arbor before 4:30. Our repo is itself a fork, so when you open it, check that the base repository is eecs498-aase/go-to-ann-arbor and not the original author's.
 
-Click. The draft is not the end. Keep pushing to it after today, and mark it ready for review when your feature is done.
+Click. The hackathon-3-sessions.zip from the last slide, on Canvas, by 4:30 as well.
+
+Click. The draft is not the end. Keep pushing to it after today, and mark it ready for review when your feature is done. If you keep working, run the script again and upload the new zip.
 -->
 
 ---
